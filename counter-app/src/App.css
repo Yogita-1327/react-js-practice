@@ -1,0 +1,19 @@
+
+div {
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  color: blue;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
